@@ -1,0 +1,347 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    background: #f4f5f7;
+    color: #222;
+}
+
+a {
+    color: #c8102e;
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin: 0 0 1.25rem;
+    color: #1a1a1a;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-top: 2rem;
+    color: #333;
+}
+
+.error,
+.success {
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-bottom: 1.25rem;
+    border-left: 4px solid transparent;
+}
+
+.error {
+    background: #fdecea;
+    color: #b3261e;
+    border-left-color: #d9453c;
+}
+
+.success {
+    background: #e6f4ea;
+    color: #1e7a34;
+    border-left-color: #2e9e4f;
+}
+
+body.login-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #c8102e, #7a0d1a);
+}
+
+.login-form {
+    background: #fff;
+    padding: 2.5rem 2.25rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 340px;
+}
+
+.login-logo {
+    display: block;
+    max-width: 160px;
+    max-height: 70px;
+    width: auto;
+    height: auto;
+    margin: 0 auto 1.25rem;
+}
+
+.login-form h1 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+}
+
+.login-form h2 {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: normal;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.login-form label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #c8102e;
+    box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.15);
+}
+
+.login-form button {
+    width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.7rem;
+    font-size: 1rem;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    color: #333;
+    padding: 0.6rem 1.5rem;
+    border-bottom: 3px solid #c8102e;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 1;
+}
+
+.topbar-logo {
+    height: 40px;
+    width: auto;
+}
+
+.topbar-user a {
+    color: #c8102e;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(200, 16, 46, 0.4);
+}
+
+.topbar-user a:hover {
+    border-bottom-color: #c8102e;
+}
+
+.layout {
+    display: flex;
+    min-height: calc(100vh - 58px);
+}
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    background: #fff;
+    border-right: 1px solid #e3e5e8;
+    padding: 1rem 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 0.65rem 1.5rem;
+    color: #444;
+    text-decoration: none;
+    border-right: 3px solid transparent;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sidebar a:hover {
+    background: #f0f2f5;
+    color: #c8102e;
+}
+
+.sidebar a.active {
+    background: #fbe7ea;
+    color: #c8102e;
+    font-weight: 600;
+    border-right-color: #c8102e;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 1.75rem 2.25rem;
+    overflow-x: auto;
+}
+
+form:not(.inline-form) {
+    max-width: 480px;
+    background: #fff;
+    padding: 1.5rem 1.75rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+form.form-large {
+    max-width: 100%;
+}
+
+form label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: #444;
+}
+
+form label:first-child {
+    margin-top: 0;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #c8102e;
+    box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.15);
+}
+
+form.inline-form {
+    display: inline;
+    margin-left: 0.5rem;
+}
+
+button,
+form input[type="submit"] {
+    background: #c8102e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.55rem 1.1rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.15s ease;
+}
+
+button:hover {
+    background: #96081e;
+}
+
+form:not(.inline-form) button {
+    margin-top: 1.5rem;
+}
+
+form + a,
+button + a {
+    margin-left: 0.75rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.7rem 0.9rem;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #f0f2f5;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #555;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover td {
+    background: #f8fafc;
+}
+
+.stats-produits td {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #c8102e;
+}
+
+.chiffre-cle {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #c8102e;
+    margin: 0.25rem 0 1rem;
+}
+
+.liens-rapides {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.liens-rapides li {
+    margin: 0;
+}
+
+.liens-rapides a {
+    display: inline-block;
+    background: #fff;
+    color: #c8102e;
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.liens-rapides a:hover {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+    transform: translateY(-1px);
+}
+
+.app-footer {
+    text-align: center;
+    padding: 1.25rem;
+    color: #888;
+    font-size: 0.8rem;
+}
